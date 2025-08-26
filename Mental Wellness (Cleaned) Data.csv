@@ -1,0 +1,2000 @@
+Gender,Country,Occupation,self_employed,family_history,treatment,Days_Indoors,Growing_Stress,Changes_Habits,Mental_Health_History,Mood_Swings,Coping_Struggles,Work_Interest,Social_Weakness,mental_health_interview,care_options
+Female,United States,Corporate,Unknown,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,Unknown,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,Unknown,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,Maybe,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,Poland,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,Maybe,Not sure
+Female,Australia,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,Canada,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United Kingdom,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,Maybe,No
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,South Africa,Corporate,Yes,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,Canada,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United Kingdom,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,Sweden,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,Sweden,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,Yes,Yes
+Female,United States,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United Kingdom,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United Kingdom,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,Maybe,Not sure
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,Yes,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,Canada,Corporate,Yes,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,Australia,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,New Zealand,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,Canada,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,Maybe,Not sure
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United Kingdom,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,Australia,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,Netherlands,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,Australia,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United Kingdom,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,India,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,Canada,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,Yes,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United Kingdom,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,Maybe,No
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,Maybe,Yes
+Female,United Kingdom,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United Kingdom,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United Kingdom,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,Canada,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United Kingdom,Corporate,Yes,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,Canada,Corporate,Yes,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,Maybe,Yes
+Female,United Kingdom,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,Canada,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United States,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,Maybe,No
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,Canada,Corporate,Yes,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United Kingdom,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,United Kingdom,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,Maybe,Yes
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,Belgium,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Not sure
+Female,Ireland,Corporate,No,No,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United Kingdom,Corporate,No,No,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,Ireland,Corporate,No,Yes,No,1-14 days,2,No,Yes,Medium,No,0,Yes,No,Yes
+Female,United Kingdom,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,Maybe,Yes
+Female,United States,Corporate,No,Yes,Yes,1-14 days,2,No,Yes,Medium,No,0,Yes,No,No
+Female,United States,Student,Unknown,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,Unknown,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,Unknown,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Poland,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,Maybe,Not sure
+Female,Australia,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,Canada,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United Kingdom,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,Maybe,No
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,South Africa,Student,Yes,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Canada,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United Kingdom,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Sweden,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,Sweden,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,Yes,Yes
+Female,United States,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United Kingdom,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,Australia,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,New Zealand,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,Canada,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United Kingdom,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,Australia,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Netherlands,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,Australia,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United Kingdom,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,India,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,Canada,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United Kingdom,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,Maybe,No
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United Kingdom,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United Kingdom,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,Canada,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United Kingdom,Student,Yes,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,Canada,Student,Yes,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,Canada,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,Maybe,No
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United Kingdom,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United Kingdom,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,Maybe,Yes
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,Belgium,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,Ireland,Student,No,No,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United Kingdom,Student,No,No,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Ireland,Student,No,Yes,No,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,Go out Every day,0,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,Unknown,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,Unknown,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,Unknown,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Poland,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,Maybe,Not sure
+Female,Australia,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,Canada,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United Kingdom,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,Maybe,No
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,South Africa,Student,Yes,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Canada,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United Kingdom,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Sweden,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,Sweden,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,Yes,Yes
+Female,United States,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United Kingdom,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,Australia,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,New Zealand,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,Canada,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United Kingdom,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,Australia,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Netherlands,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,Australia,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United Kingdom,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,India,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,Canada,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United Kingdom,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,Maybe,No
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United Kingdom,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United Kingdom,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,Canada,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United Kingdom,Student,Yes,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,Canada,Student,Yes,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,Canada,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United States,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,Maybe,No
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United Kingdom,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,United Kingdom,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,Maybe,Yes
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,Belgium,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Not sure
+Female,Ireland,Student,No,No,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United Kingdom,Student,No,No,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,Ireland,Student,No,Yes,No,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,More than 2 months,2,Yes,No,Medium,Yes,1,No,No,No
+Female,United States,Business,Unknown,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,Unknown,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,Unknown,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,Maybe,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,Poland,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,Maybe,Not sure
+Female,Australia,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,Canada,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United Kingdom,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,Maybe,No
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,South Africa,Business,Yes,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,Canada,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United Kingdom,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,Sweden,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,Sweden,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,Yes,Yes
+Female,United States,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United Kingdom,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United Kingdom,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,Maybe,Not sure
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,Yes,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,Canada,Business,Yes,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,Australia,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,New Zealand,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,Canada,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,Maybe,Not sure
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United Kingdom,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,Australia,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,Netherlands,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,Australia,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United Kingdom,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,India,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,Canada,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,Yes,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United Kingdom,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,Maybe,No
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,Maybe,Yes
+Female,United Kingdom,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United Kingdom,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United Kingdom,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,Canada,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United Kingdom,Business,Yes,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,Canada,Business,Yes,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,Maybe,Yes
+Female,United Kingdom,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,Canada,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United States,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,Maybe,No
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,Canada,Business,Yes,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United Kingdom,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,United Kingdom,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,Maybe,Yes
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,Belgium,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Not sure
+Female,Ireland,Business,No,No,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United Kingdom,Business,No,No,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,Ireland,Business,No,Yes,No,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,Yes
+Female,United Kingdom,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,Maybe,Yes
+Female,United States,Business,No,Yes,Yes,Go out Every day,2,Maybe,No,Low,No,1,Maybe,No,No
+Female,United States,Student,Unknown,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,Unknown,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,Unknown,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,Poland,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,Maybe,Not sure
+Female,Australia,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,Canada,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United Kingdom,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,Maybe,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,South Africa,Student,Yes,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,Canada,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,Sweden,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,Sweden,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,Yes,Yes
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,Australia,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,New Zealand,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,Canada,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,Australia,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,Netherlands,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,Australia,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United Kingdom,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,India,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,Canada,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United Kingdom,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,Maybe,No
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United Kingdom,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,Canada,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United Kingdom,Student,Yes,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,Canada,Student,Yes,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,Canada,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,Maybe,No
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,United Kingdom,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,Maybe,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,Belgium,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Not sure
+Female,Ireland,Student,No,No,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,Ireland,Student,No,Yes,No,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,No,0,Yes,No,No
+Female,United States,Business,Unknown,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,Unknown,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,Unknown,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,Maybe,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,Poland,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,Maybe,Not sure
+Female,Australia,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,Canada,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United Kingdom,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,Maybe,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,South Africa,Business,Yes,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,Canada,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United Kingdom,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,Sweden,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,Sweden,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,Yes,Yes
+Female,United States,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United Kingdom,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United Kingdom,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,Maybe,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,Yes,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,Canada,Business,Yes,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,Australia,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,New Zealand,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,Canada,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,Maybe,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United Kingdom,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,Australia,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,Netherlands,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,Australia,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United Kingdom,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,India,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,Canada,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,Yes,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United Kingdom,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,Maybe,No
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,Maybe,Yes
+Female,United Kingdom,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United Kingdom,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United Kingdom,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,Canada,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United Kingdom,Business,Yes,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,Canada,Business,Yes,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,Maybe,Yes
+Female,United Kingdom,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,Canada,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United States,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,Maybe,No
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,Canada,Business,Yes,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United Kingdom,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,United Kingdom,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,Maybe,Yes
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,Belgium,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Not sure
+Female,Ireland,Business,No,No,No,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United Kingdom,Business,No,No,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,Ireland,Business,No,Yes,No,More than 2 months,2,No,No,High,No,0,Maybe,No,Yes
+Female,United Kingdom,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,Maybe,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,2,No,No,High,No,0,Maybe,No,No
+Female,United States,Housewife,Unknown,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,Unknown,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,Unknown,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,Maybe,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,Poland,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,Maybe,Not sure
+Female,Australia,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,Canada,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United Kingdom,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,Maybe,No
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,South Africa,Housewife,Yes,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,Canada,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United Kingdom,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,Sweden,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,Sweden,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,Yes,Yes
+Female,United States,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United Kingdom,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United Kingdom,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,Maybe,Not sure
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,Yes,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,Canada,Housewife,Yes,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,Australia,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,New Zealand,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,Canada,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,Maybe,Not sure
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United Kingdom,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,Australia,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,Netherlands,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,Australia,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United Kingdom,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,India,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,Canada,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,Yes,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United Kingdom,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,Maybe,No
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,Maybe,Yes
+Female,United Kingdom,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United Kingdom,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United Kingdom,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,Canada,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United Kingdom,Housewife,Yes,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,Canada,Housewife,Yes,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,Maybe,Yes
+Female,United Kingdom,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,Canada,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,Maybe,No
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,Canada,Housewife,Yes,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United Kingdom,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,United Kingdom,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,Maybe,Yes
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,Belgium,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Not sure
+Female,Ireland,Housewife,No,No,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United Kingdom,Housewife,No,No,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,Ireland,Housewife,No,Yes,No,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,Yes
+Female,United Kingdom,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,Maybe,Yes
+Female,United States,Housewife,No,Yes,Yes,15-30 days,2,Yes,No,Low,Yes,0,Maybe,No,No
+Female,United States,Housewife,Unknown,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,Unknown,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,Unknown,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,Maybe,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,Poland,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,Maybe,Not sure
+Female,Australia,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,Canada,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United Kingdom,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,Maybe,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,South Africa,Housewife,Yes,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,Canada,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United Kingdom,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,Sweden,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,Sweden,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,Yes,Yes
+Female,United States,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United Kingdom,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United Kingdom,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,Maybe,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,Yes,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,Canada,Housewife,Yes,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,Australia,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,New Zealand,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,Canada,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,Maybe,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United Kingdom,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,Australia,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,Netherlands,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,Australia,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United Kingdom,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,India,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,Canada,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,Yes,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United Kingdom,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,Maybe,No
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,Maybe,Yes
+Female,United Kingdom,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United Kingdom,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United Kingdom,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,Canada,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United Kingdom,Housewife,Yes,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,Canada,Housewife,Yes,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,Maybe,Yes
+Female,United Kingdom,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,Canada,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,Maybe,No
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,Canada,Housewife,Yes,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United Kingdom,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,United Kingdom,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,Maybe,Yes
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,Belgium,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Not sure
+Female,Ireland,Housewife,No,No,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United Kingdom,Housewife,No,No,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,Ireland,Housewife,No,Yes,No,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,Yes
+Female,United Kingdom,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,Maybe,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,0,No,Maybe,Medium,No,0,Maybe,No,No
+Female,United States,Student,Unknown,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,Unknown,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,Unknown,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,Poland,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,Maybe,Not sure
+Female,Australia,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,Canada,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United Kingdom,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,Maybe,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,South Africa,Student,Yes,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,Canada,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,Sweden,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,Sweden,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,Yes,Yes
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,Australia,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,New Zealand,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,Canada,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,Australia,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,Netherlands,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,Australia,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United Kingdom,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,India,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,Canada,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United Kingdom,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,Maybe,No
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United Kingdom,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,Canada,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United Kingdom,Student,Yes,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,Canada,Student,Yes,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,Canada,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,Maybe,No
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,United Kingdom,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,Maybe,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,Belgium,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Not sure
+Female,Ireland,Student,No,No,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,Ireland,Student,No,Yes,No,1-14 days,2,Maybe,No,Medium,No,0,No,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Maybe,No,Medium,No,0,No,No,No
+Female,United States,Others,Unknown,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,Unknown,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,Unknown,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,Maybe,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,Poland,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,Maybe,Not sure
+Female,Australia,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,Canada,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United Kingdom,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,Maybe,No
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,South Africa,Others,Yes,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,Canada,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United Kingdom,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,Sweden,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,Sweden,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,Yes,Yes
+Female,United States,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United Kingdom,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United Kingdom,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,Maybe,Not sure
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,Yes,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,Canada,Others,Yes,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,Australia,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,New Zealand,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,Canada,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,Maybe,Not sure
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United Kingdom,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,Australia,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,Netherlands,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,Australia,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United Kingdom,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,India,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,Canada,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,Yes,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United Kingdom,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,Maybe,No
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,Maybe,Yes
+Female,United Kingdom,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United Kingdom,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United Kingdom,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,Canada,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United Kingdom,Others,Yes,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,Canada,Others,Yes,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,Maybe,Yes
+Female,United Kingdom,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,Canada,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United States,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,Maybe,No
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,Canada,Others,Yes,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United Kingdom,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,United Kingdom,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,Maybe,Yes
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,Belgium,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Not sure
+Female,Ireland,Others,No,No,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United Kingdom,Others,No,No,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,Ireland,Others,No,Yes,No,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,Yes
+Female,United Kingdom,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,Maybe,Yes
+Female,United States,Others,No,Yes,Yes,More than 2 months,2,Maybe,Maybe,Medium,Yes,1,Yes,No,No
+Female,United States,Student,Unknown,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,Unknown,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,Unknown,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,Poland,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,Maybe,Not sure
+Female,Australia,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,Canada,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United Kingdom,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,Maybe,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,South Africa,Student,Yes,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,Canada,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,Sweden,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,Sweden,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,Yes,Yes
+Female,United States,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,Australia,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,New Zealand,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,Canada,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,Australia,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,Netherlands,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,Australia,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United Kingdom,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,India,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,Canada,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United Kingdom,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,Maybe,No
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United Kingdom,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,Canada,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United Kingdom,Student,Yes,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,Canada,Student,Yes,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,Canada,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United States,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,Maybe,No
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,United Kingdom,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,Maybe,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,Belgium,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Not sure
+Female,Ireland,Student,No,No,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United Kingdom,Student,No,No,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,Ireland,Student,No,Yes,No,1-14 days,2,Yes,No,High,No,2,Maybe,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,2,Yes,No,High,No,2,Maybe,No,No
+Female,United States,Housewife,Unknown,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,Unknown,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,Unknown,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,Maybe,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,Poland,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,Maybe,Not sure
+Female,Australia,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,Canada,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United Kingdom,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,Maybe,No
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,South Africa,Housewife,Yes,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,Canada,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United Kingdom,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,Sweden,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,Sweden,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,Yes,Yes
+Female,United States,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United Kingdom,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United Kingdom,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,Maybe,Not sure
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,Yes,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,Canada,Housewife,Yes,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,Australia,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,New Zealand,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,Canada,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,Maybe,Not sure
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United Kingdom,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,Australia,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,Netherlands,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,Australia,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United Kingdom,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,India,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,Canada,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,Yes,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United Kingdom,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,Maybe,No
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,Maybe,Yes
+Female,United Kingdom,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United Kingdom,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United Kingdom,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,Canada,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United Kingdom,Housewife,Yes,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,Canada,Housewife,Yes,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,Maybe,Yes
+Female,United Kingdom,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,Canada,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United States,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,Maybe,No
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,Canada,Housewife,Yes,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United Kingdom,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,United Kingdom,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,Maybe,Yes
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,Belgium,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Not sure
+Female,Ireland,Housewife,No,No,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United Kingdom,Housewife,No,No,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,Ireland,Housewife,No,Yes,No,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,Yes
+Female,United Kingdom,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,Maybe,Yes
+Female,United States,Housewife,No,Yes,Yes,Go out Every day,0,No,No,Medium,Yes,2,Maybe,No,No
+Female,United States,Student,Unknown,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,Unknown,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,Unknown,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,Poland,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,Maybe,Not sure
+Female,Australia,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,Canada,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United Kingdom,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,Maybe,No
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,South Africa,Student,Yes,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,Canada,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United Kingdom,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,Sweden,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,Sweden,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,Yes,Yes
+Female,United States,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United Kingdom,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,Australia,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,New Zealand,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,Canada,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United Kingdom,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,Australia,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,Netherlands,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,Australia,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United Kingdom,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,India,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,Canada,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United Kingdom,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,Maybe,No
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United Kingdom,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United Kingdom,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,Canada,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United Kingdom,Student,Yes,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,Canada,Student,Yes,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,Canada,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United States,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,Maybe,No
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United Kingdom,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,United Kingdom,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,Maybe,Yes
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,Belgium,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Not sure
+Female,Ireland,Student,No,No,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United Kingdom,Student,No,No,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,Ireland,Student,No,Yes,No,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,31-60 days,2,No,Maybe,Medium,Yes,0,Maybe,No,No
+Female,United States,Student,Unknown,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,Unknown,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,Unknown,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,Poland,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,Maybe,Not sure
+Female,Australia,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,Canada,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United Kingdom,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,Maybe,No
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,South Africa,Student,Yes,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,Canada,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United Kingdom,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,Sweden,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,Sweden,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,Yes,Yes
+Female,United States,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United Kingdom,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,Australia,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,New Zealand,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,Canada,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,Maybe,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United Kingdom,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,Australia,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,Netherlands,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,Australia,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United Kingdom,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,India,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,Canada,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,Yes,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United Kingdom,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,Maybe,No
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United Kingdom,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,Canada,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United Kingdom,Student,Yes,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,Canada,Student,Yes,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,Maybe,Yes
+Female,United Kingdom,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,Canada,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United States,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,Maybe,No
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,Canada,Student,Yes,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United Kingdom,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,United Kingdom,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,Maybe,Yes
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,Belgium,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Not sure
+Female,Ireland,Student,No,No,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United Kingdom,Student,No,No,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,Ireland,Student,No,Yes,No,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,Yes
+Female,United Kingdom,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,Maybe,Yes
+Female,United States,Student,No,Yes,Yes,1-14 days,0,Maybe,Yes,Low,No,2,Yes,No,No
+Female,United States,Business,Unknown,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,Unknown,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,Unknown,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,Maybe,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,Poland,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,Maybe,Not sure
+Female,Australia,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,Canada,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United Kingdom,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,Maybe,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,South Africa,Business,Yes,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,Canada,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United Kingdom,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,Sweden,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,Sweden,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,Yes,Yes
+Female,United States,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United Kingdom,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United Kingdom,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,Maybe,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,Yes,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,Canada,Business,Yes,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,Australia,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,New Zealand,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,Canada,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,Maybe,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United Kingdom,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,Australia,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,Netherlands,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,Australia,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United Kingdom,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,India,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,Canada,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,Yes,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United Kingdom,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,Maybe,No
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,Maybe,Yes
+Female,United Kingdom,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United Kingdom,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United Kingdom,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,Canada,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United Kingdom,Business,Yes,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,Canada,Business,Yes,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,Maybe,Yes
+Female,United Kingdom,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,Canada,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United States,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,Maybe,No
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,Canada,Business,Yes,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United Kingdom,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,United Kingdom,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,Maybe,Yes
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,Belgium,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Not sure
+Female,Ireland,Business,No,No,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United Kingdom,Business,No,No,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,Ireland,Business,No,Yes,No,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,Yes
+Female,United Kingdom,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,Maybe,Yes
+Female,United States,Business,No,Yes,Yes,More than 2 months,1,Maybe,No,Medium,Yes,2,No,No,No
+Female,United States,Housewife,Unknown,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,Unknown,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,Unknown,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,Maybe,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,Poland,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,Maybe,Not sure
+Female,Australia,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,Canada,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United Kingdom,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,Maybe,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,South Africa,Housewife,Yes,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,Canada,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United Kingdom,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,Sweden,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,Sweden,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,Yes,Yes
+Female,United States,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United Kingdom,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United Kingdom,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,Maybe,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,Yes,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,Canada,Housewife,Yes,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,Australia,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,New Zealand,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,Canada,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,Maybe,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United Kingdom,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,Australia,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,Netherlands,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,Australia,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United Kingdom,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,India,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,Canada,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,Yes,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United Kingdom,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,Maybe,No
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,Maybe,Yes
+Female,United Kingdom,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United Kingdom,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United Kingdom,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,Canada,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United Kingdom,Housewife,Yes,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,Canada,Housewife,Yes,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,Maybe,Yes
+Female,United Kingdom,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,Canada,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United States,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,Maybe,No
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,Canada,Housewife,Yes,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United Kingdom,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,United Kingdom,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,Maybe,Yes
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,Belgium,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Not sure
+Female,Ireland,Housewife,No,No,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United Kingdom,Housewife,No,No,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,Ireland,Housewife,No,Yes,No,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,Yes
+Female,United Kingdom,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,Maybe,Yes
+Female,United States,Housewife,No,Yes,Yes,1-14 days,2,Maybe,Yes,Low,Yes,1,Yes,No,No
+Female,United States,Others,Unknown,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,Unknown,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,No
+Female,United States,Others,Unknown,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,Maybe,Yes
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,Poland,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,Maybe,Not sure
+Female,Australia,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,No
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,No
+Female,United States,Others,No,Yes,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,No
+Female,Canada,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United Kingdom,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,Maybe,No
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,South Africa,Others,Yes,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,No
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,Canada,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United Kingdom,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,No
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,Sweden,Others,No,Yes,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,No
+Female,Sweden,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,Yes,Yes
+Female,United States,Others,No,Yes,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United Kingdom,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United Kingdom,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,Maybe,Not sure
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,Yes,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,No
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,Canada,Others,Yes,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,Australia,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,New Zealand,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,No
+Female,Canada,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,No,No,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,Maybe,Not sure
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Not sure
+Female,United States,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,No
+Female,United States,Others,No,Yes,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,Yes
+Female,United Kingdom,Others,No,No,Yes,1-14 days,2,Maybe,Maybe,High,Yes,0,Yes,No,No
